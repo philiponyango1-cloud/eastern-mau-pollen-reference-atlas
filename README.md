@@ -5,7 +5,7 @@
 ---
 
 ## Visual Reference Atlas & Downloads
-* 📄 **[Pollen Atlas of Eastern Mau Bee Forage (Melliferous and Polleniferous Species)](./Pollen_atlas_of_Eastern_Mau_bee_forage_Melliferous_and_Polleniferous_species.pdf)** — Complete photomicrograph atlas (`400X–1000X`) paired with the 76-taxon taxonomic key (`a – x2`).
+* 📄 **[Pollen Atlas of Eastern Mau Bee Forage (Melliferous and Polleniferous Species) (PDF)](./Pollen_atlas_of_Eastern_Mau_bee_forage_Melliferous_and_Polleniferous_species.pdf)** — Complete photomicrograph atlas (`400X–1000X`) paired with the 76-taxon taxonomic key (`a – x2`).
 
 ---
 
